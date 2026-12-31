@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For You</title>
+  <meta name="description" content="A romantic virtual gift of flowers for long-distance love.">
+  <meta name="theme-color" content="#22040a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="on-landing">
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 20.4s-7.7-4.6-9.3-9.5C1.6 7.5 3.800 4.4 7.200 4.400c2 0 3.700 1.100 4.800 3 1.100-1.900 2.800-3 4.800-3 3.400 0 5.600 3.100 4.500 6.500-1.600 4.9-9.3 9.5-9.3 9.5z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.500" width="14" height="10" rx="3"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.800l4.500 4.400L19 7.500"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round" d="M14.500 5 7.500 12l7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round" d="M9.500 5l7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M9.500 17.500V6l10-2v11.500"/><circle cx="6.800" cy="17.500" r="2.700"/><circle cx="16.800" cy="15.500" r="2.700"/></g></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M9.500 17.500V6l10-2v11.500"/><circle cx="6.800" cy="17.500" r="2.700"/><circle cx="16.800" cy="15.500" r="2.700"/><path d="M3.500 3.500l17 17"/></g></symbol>
+  </svg>
+
+  <div class="silk" aria-hidden="true"></div>
+
+  <!-- Envelope -->
+  <div id="landing" class="landing">
+    <div class="stage">
+      <button id="envelope" class="envelope" type="button" aria-label="Open your letter">
+        <span class="env">
+          <span class="env-shadow"></span>
+          <span class="env-open">
+            <img class="env-layer" src="assets/envelope/env-back.webp" alt="">
+            <span class="env-card">
+              <span class="env-card-text">For you, My Love.</span>
+              <svg class="env-card-heart"><use href="#i-heart"/></svg>
+            </span>
+            <img class="env-layer env-pocket" src="assets/envelope/env-pocket.webp" alt="">
+          </span>
+          <img class="env-layer env-closed" src="assets/envelope/env-closed.webp" alt="">
+          <span class="env-flap">
+            <img class="flap-front" src="assets/envelope/env-flap-front.webp" alt="">
+            <img class="flap-back" src="assets/envelope/env-flap-back.webp" alt="">
+          </span>
+          <span class="env-seal">
+            <span class="pulse"></span>
+            <img class="seal-half seal-left" src="assets/envelope/seal.webp" alt="">
+            <img class="seal-half seal-right" src="assets/envelope/seal.webp" alt="">
+            <img class="seal-whole" src="assets/envelope/seal.webp" alt="">
+          </span>
+        </span>
+      </button>
+      <p class="caption">For you, My Love.</p>
+      <p class="hint">(tap to open)</p>
+    </div>
+  </div>
+
+  <!-- From me to you -->
+  <main id="page2" class="page page2" hidden>
+    <header class="hero">
+      <div class="bouquet" aria-hidden="true">
+        <img class="bq bq-leaf1" src="assets/flowers/leaf-1.webp" alt="">
+        <img class="bq bq-leaf2" src="assets/flowers/leaf-2.webp" alt="">
+        <img class="bq bq-anemone" src="assets/flowers/anemone-white.webp" alt="">
+        <img class="bq bq-champagne" src="assets/flowers/rose-champagne.webp" alt="">
+        <img class="bq bq-peony" src="assets/flowers/peony-blush.webp" alt="">
+        <img class="bq bq-crimson" src="assets/flowers/rose-crimson.webp" alt="">
+        <img class="bq bq-burgundy" src="assets/flowers/rose-burgundy.webp" alt="">
+        <img class="bq bq-ranunculus" src="assets/flowers/ranunculus-ivory.webp" alt="">
+        <img class="bq bq-petal1" src="assets/flowers/petal-crimson.webp" alt="">
+        <img class="bq bq-petal2" src="assets/flowers/petal-blush.webp" alt="">
+      </div>
+      <h1>From me to you.</h1>
+      <p class="sub">This is how much I love you.</p>
+    </header>
+
+    <figure class="portrait">
+      <img class="pt-leaf" src="assets/flowers/leaf-2.webp" alt="">
+      <img class="pt-photo" src="assets/photos/centre.jpg" alt="Us">
+      <img class="pt-rose" src="assets/flowers/rose-burgundy.webp" alt="">
+      <img class="pt-ranunculus" src="assets/flowers/ranunculus-ivory.webp" alt="">
+      <img class="pt-anemone" src="assets/flowers/anemone-white.webp" alt="">
+    </figure>
+
+    <div class="flourish" aria-hidden="true">
+      <svg><use href="#i-heart"/></svg>
+    </div>
+
+    <p class="poem">
+      <span><b>In your smile,</b> <b>I found my peace.</b></span>
+      <span><b>In your love,</b> <b>I found my home.</b></span>
+    </p>
+
+    <div class="gate">
+      <button id="lock-btn" class="gate-btn" type="button" aria-label="Tap to unlock">
+        <img class="gate-env" src="assets/envelope/env-closed.webp" alt="">
+        <img class="gate-seal" src="assets/envelope/seal.webp" alt="">
+      </button>
+      <p id="lock-hint" class="gate-hint"><svg class="ic"><use href="#i-lock"/></svg>tap to open</p>
+      <p id="lock-done" class="gate-done" hidden><svg class="ic"><use href="#i-check"/></svg>Unlocked</p>
+    </div>
+  </main>
+
+  <!-- Our moments -->
+  <main id="page3" class="page page3" hidden>
+    <button id="back" class="glass back" type="button" aria-label="Back">
+      <svg class="ic"><use href="#i-back"/></svg><span>Back</span>
+    </button>
+
+    <section class="moments" aria-labelledby="moments-title">
+      <h2 id="moments-title" class="moments-title">
+        <svg class="ic"><use href="#i-heart"/></svg>our moments<svg class="ic"><use href="#i-heart"/></svg>
+      </h2>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section class="letter-wrap">
+      <img class="letter-seal" src="assets/envelope/seal.webp" alt="">
+      <article id="letter" class="letter"></article>
+    </section>
+
+    <footer class="outro">
+      <div class="outro-flowers" aria-hidden="true">
+        <img class="of of-leaf" src="assets/flowers/leaf-1.webp" alt="">
+        <img class="of of-peony" src="assets/flowers/peony-blush.webp" alt="">
+        <img class="of of-rose" src="assets/flowers/rose-crimson.webp" alt="">
+        <img class="of of-anemone" src="assets/flowers/anemone-white.webp" alt="">
+      </div>
+      <h2>I will always love you</h2>
+      <p>From, your forever</p>
+    </footer>
+  </main>
+
+  <!-- Passkey -->
+  <div id="passkey" class="passkey" role="dialog" aria-modal="true" aria-labelledby="pk-title" hidden>
+    <button class="glass round pk-close" type="button" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button>
+    <div class="pk-body">
+      <div class="pk-head">
+      <svg class="pk-lock" viewBox="0 0 48 58" aria-hidden="true">
+        <path class="pk-shackle" d="M13.500 30V18.500a10.500 10.500 0 0 1 21 0V30"/>
+        <rect class="pk-case" x="6.500" y="26" width="35" height="28" rx="9"/>
+        <path class="pk-heart" d="M24 46.500s-7.400-4.400-8.900-9.1c-1-3.200 1.100-6.100 4.300-6.100 1.900 0 3.600 1.100 4.600 2.900 1-1.800 2.700-2.900 4.600-2.900 3.200 0 5.300 2.900 4.300 6.100-1.500 4.700-8.900 9.100-8.900 9.100z"/>
+      </svg>
+      <p id="pk-title" class="pk-title" aria-live="polite">Enter Passkey</p>
+      <div class="pk-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="pk-error" role="alert"></p>
+      </div>
+      <div class="pk-pad">
+        <button type="button" data-key="1">1</button>
+        <button type="button" data-key="2">2</button>
+        <button type="button" data-key="3">3</button>
+        <button type="button" data-key="4">4</button>
+        <button type="button" data-key="5">5</button>
+        <button type="button" data-key="6">6</button>
+        <button type="button" data-key="7">7</button>
+        <button type="button" data-key="8">8</button>
+        <button type="button" data-key="9">9</button>
+        <span></span>
+        <button type="button" data-key="0">0</button>
+        <button type="button" data-key="del" class="pk-del">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div id="loading" class="loading" hidden>
+    <div class="wreath" aria-hidden="true">
+      <svg class="wreath-arc" viewBox="0 0 200 200"><circle cx="100" cy="100" r="41"/><circle class="arc" cx="100" cy="100" r="41"/></svg>
+      <div class="wreath-ring"></div>
+      <img class="wreath-seal" src="assets/envelope/seal.webp" alt="">
+    </div>
+    <p class="loading-text" role="status">Loading</p>
+  </div>
+
+  <!-- Photo viewer -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Memory" hidden>
+    <div class="vw-track">
+      <div class="vw-slide"><img alt=""></div>
+      <div class="vw-slide"><img alt="Memory"></div>
+      <div class="vw-slide"><img alt=""></div>
+    </div>
+    <button class="glass round vw-close" type="button" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button>
+    <button class="glass round vw-prev" type="button" aria-label="Previous photo"><svg class="ic"><use href="#i-back"/></svg></button>
+    <button class="glass round vw-next" type="button" aria-label="Next photo"><svg class="ic"><use href="#i-next"/></svg></button>
+    <p class="glass vw-count" aria-live="polite"></p>
+  </div>
+
+  <button id="music" class="glass round music" type="button" aria-label="Pause music" hidden><svg class="ic"><use href="#i-music"/></svg></button>
+  <canvas id="bloom" class="bloom" aria-hidden="true" hidden></canvas>
+  <audio id="bg-music" loop preload="none"></audio>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
